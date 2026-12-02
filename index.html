@@ -10,37 +10,54 @@
 <style>
 body{margin:0;background:#F2ECE1}
 a{color:#586358}a:hover{color:#46514A}
+@media (max-width: 640px){
+.ap-nav-wrap{padding:4px 12px !important;gap:0 18px !important}
+.ap-nav{display:contents !important}
+.ap-nav-link{font-size:13px !important;min-height:44px !important}
+.ap-head{padding:40px 20px 170px !important;gap:24px !important}
+.ap-claim{width:auto !important;max-width:100% !important;height:auto !important;font-size:24px !important;line-height:1.2 !important}
+.ap-services{padding:0 !important;border-right:0 !important;row-gap:4px !important}
+.ap-service{border-left:0 !important;padding:2px 10px !important;font-size:14px !important}
+.ap-main{padding:0 16px 64px !important;gap:18px !important}
+.ap-box{padding:28px 22px 26px !important;gap:20px !important}
+.ap-intro{font-size:21px !important}
+.ap-intro blockquote{margin:10px 0 0 !important}
+.ap-card{padding:28px 22px 22px !important}
+.ap-card h2{padding-right:30px !important}
+.ap-num{font-size:52px !important;top:10px !important;right:18px !important}
+.ap-grid{grid-template-columns:minmax(0,1fr) !important;gap:22px !important}
+}
 </style>
 </head>
 <body>
 <div style="font-family: 'Jost', sans-serif; color: #46514A; background: #F2ECE1">
 
 <div style="background: #FBF8F2; border-bottom: 1px solid #E3DCCD">
-<div style="max-width: 1160px; margin: 0 auto; padding: 8px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 72px">
-<nav aria-label="Pagine" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0 72px"><a href="in-sala.html" style="color: #46514A; text-decoration: none; font-size: 17px; min-height: 52px; display: inline-flex; align-items: center">IN SALA<br></a><a href="in-cucina.html" style="color: #46514A; text-decoration: none; font-size: 17px; min-height: 52px; display: inline-flex; align-items: center">IN CUCINA</a><a href="in-cantina-e-al-bar.html" style="color: #46514A; text-decoration: none; font-size: 17px; min-height: 52px; display: inline-flex; align-items: center">IN CANTINA E AL BAR</a><a href="gestione-dei-costi.html" style="color: #46514A; text-decoration: none; font-size: 17px; min-height: 52px; display: inline-flex; align-items: center">GESTIONE DEI COSTI</a></nav><a href="come-funziona.html" style="color: #46514A; text-decoration: none; font-size: 17px; min-height: 52px; display: inline-flex; align-items: center">COME FUNZIONA?</a>
+<div class="ap-nav-wrap" style="max-width: 1160px; margin: 0 auto; padding: 8px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 72px">
+<nav class="ap-nav" aria-label="Pagine" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0 72px"><a href="in-sala.html" class="ap-nav-link" style="color: #46514A; text-decoration: none; font-size: 17px; min-height: 52px; display: inline-flex; align-items: center">IN SALA<br></a><a href="in-cucina.html" class="ap-nav-link" style="color: #46514A; text-decoration: none; font-size: 17px; min-height: 52px; display: inline-flex; align-items: center">IN CUCINA</a><a href="in-cantina-e-al-bar.html" class="ap-nav-link" style="color: #46514A; text-decoration: none; font-size: 17px; min-height: 52px; display: inline-flex; align-items: center">IN CANTINA E AL BAR</a><a href="gestione-dei-costi.html" class="ap-nav-link" style="color: #46514A; text-decoration: none; font-size: 17px; min-height: 52px; display: inline-flex; align-items: center">GESTIONE DEI COSTI</a></nav><a href="come-funziona.html" class="ap-nav-link" style="color: #46514A; text-decoration: none; font-size: 17px; min-height: 52px; display: inline-flex; align-items: center">COME FUNZIONA?</a>
 </div>
 </div>
 
 <header style="position: relative; overflow: hidden; background: #8A968A; color: #FFFFFF">
 <img src="img/monogramma-bianco.png" alt="" aria-hidden="true" style="position: absolute; right: -90px; top: -60px; height: 900px; width: auto; opacity: 0.1; pointer-events: none">
-<div style="position: relative; max-width: 1160px; margin: 0 auto; padding: clamp(48px, 6vw, 84px) 32px 210px; display: flex; flex-direction: column; align-items: center; gap: 36px; text-align: center">
+<div class="ap-head" style="position: relative; max-width: 1160px; margin: 0 auto; padding: clamp(48px, 6vw, 84px) 32px 210px; display: flex; flex-direction: column; align-items: center; gap: 36px; text-align: center">
 
 <span style="position: relative; display: inline-block; font-size: 16px">
 <img src="img/logo-bianco.png" alt="Aplomb" style="display: block; height: clamp(160px, 18vw, 240px); width: auto; filter: drop-shadow(0 10px 18px rgba(47,55,49,0.45))">
 <span aria-label="marchio depositato" style="position: absolute; left: 100%; top: 68%; margin-left: 6px; font-size: 19px; font-weight: 600; color: #FFFFFF; text-shadow: 0 4px 10px rgba(47,55,49,0.45)">™</span>
-</span><h1 style="margin: 0; font-family: &quot;Jost&quot;; font-weight: 400; line-height: 1.14; color: #FFFFFF; opacity: 0.5; width: 829px; height: 41px; font-size: 39px; text-shadow: 0 5px 12px rgba(47,55,49,0.7)">Il tuo savoir-faire, <em>di mano in mano.</em></h1>
+</span><h1 class="ap-claim" style="margin: 0; font-family: &quot;Jost&quot;; font-weight: 400; line-height: 1.14; color: #FFFFFF; opacity: 0.5; width: 829px; height: 41px; font-size: 39px; text-shadow: 0 5px 12px rgba(47,55,49,0.7)">Il tuo savoir-faire, <em>di mano in mano.</em></h1>
 <div style="display: flex; flex-direction: column; align-items: center; gap: 22px">
 
-<ul style="list-style: none; margin: 0; padding: 0 22px 0 0; display: flex; flex-wrap: wrap; justify-content: center; row-gap: 10px; border-right: 1px solid rgba(255,255,255,0.45); text-shadow: 0 4px 10px rgba(47,55,49,0.45)"><li style="padding: 6px 22px; border-left: 1px solid rgba(255,255,255,0.45); font-size: 19px; font-weight: 600; color: #FFFFFF; opacity: 0.9">SCHEDE TECNICHE</li><li style="padding: 6px 22px; border-left: 1px solid rgba(255,255,255,0.45); font-size: 19px; font-weight: 600; color: #FFFFFF; opacity: 0.9">FORMAZIONE DEL PERSONALE</li><li style="padding: 6px 22px; border-left: 1px solid rgba(255,255,255,0.45); font-size: 19px; font-weight: 600; color: #FFFFFF; opacity: 0.9">CONTROLLO DEI COSTI<br></li><li style="padding: 6px 22px; border-left: 1px solid rgba(255,255,255,0.45); font-size: 19px; font-weight: 600; color: #FFFFFF; opacity: 0.9">GESTIONE DEL MAGAZZINO</li></ul>
+<ul class="ap-services" style="list-style: none; margin: 0; padding: 0 22px 0 0; display: flex; flex-wrap: wrap; justify-content: center; row-gap: 10px; border-right: 1px solid rgba(255,255,255,0.45); text-shadow: 0 4px 10px rgba(47,55,49,0.45)"><li class="ap-service" style="padding: 6px 22px; border-left: 1px solid rgba(255,255,255,0.45); font-size: 19px; font-weight: 600; color: #FFFFFF; opacity: 0.9">SCHEDE TECNICHE</li><li class="ap-service" style="padding: 6px 22px; border-left: 1px solid rgba(255,255,255,0.45); font-size: 19px; font-weight: 600; color: #FFFFFF; opacity: 0.9">FORMAZIONE DEL PERSONALE</li><li class="ap-service" style="padding: 6px 22px; border-left: 1px solid rgba(255,255,255,0.45); font-size: 19px; font-weight: 600; color: #FFFFFF; opacity: 0.9">CONTROLLO DEI COSTI<br></li><li class="ap-service" style="padding: 6px 22px; border-left: 1px solid rgba(255,255,255,0.45); font-size: 19px; font-weight: 600; color: #FFFFFF; opacity: 0.9">GESTIONE DEL MAGAZZINO</li></ul>
 </div>
 </div>
 </header>
 
-<main style="position: relative; max-width: 1160px; margin: -130px auto 0; padding: 0 32px 96px; display: flex; flex-wrap: wrap; gap: 28px">
-<section style="flex: 1 1 100%; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 24px 56px; padding: 48px 48px 44px; background: #FBF8F2; border-radius: 6px; box-shadow: 0 1px 2px rgba(47,55,49,0.06), 0 22px 44px -26px rgba(47,55,49,0.38)">
+<main class="ap-main" style="position: relative; max-width: 1160px; margin: -130px auto 0; padding: 0 32px 96px; display: flex; flex-wrap: wrap; gap: 28px">
+<section class="ap-box" style="flex: 1 1 100%; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 24px 56px; padding: 48px 48px 44px; background: #FBF8F2; border-radius: 6px; box-shadow: 0 1px 2px rgba(47,55,49,0.06), 0 22px 44px -26px rgba(47,55,49,0.38)">
 <div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 16px">
 
-<h2 style="margin: 0; font-family: 'Lora', serif; font-weight: 400; font-size: 27px; line-height: 1.32; color: #586358"><span style="font-size: 12px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #5F6960; text-align: start; font-family: Jost, sans-serif; line-height: normal">Che cos’è Aplomb</span><blockquote dir="ltr"><p dir="ltr">Un'applicazione cucita addosso al tuo locale: porta il tuo nome, il tuo logo e i tuoi colori, e contiene soltanto i tuoi piatti, i tuoi vini e i tuoi cocktail. Ti aiuta a controllare i costi, a gestire il magazzino e a formare il personale.<br></p>
+<h2 class="ap-intro" style="margin: 0; font-family: 'Lora', serif; font-weight: 400; font-size: 27px; line-height: 1.32; color: #586358"><span style="font-size: 12px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #5F6960; text-align: start; font-family: Jost, sans-serif; line-height: normal">Che cos’è Aplomb</span><blockquote dir="ltr"><p dir="ltr">Un'applicazione cucita addosso al tuo locale: porta il tuo nome, il tuo logo e i tuoi colori, e contiene soltanto i tuoi piatti, i tuoi vini e i tuoi cocktail. Ti aiuta a controllare i costi, a gestire il magazzino e a formare il personale.<br></p>
 </blockquote>
 <p dir="ltr"></p></h2>
 </div>
@@ -51,8 +68,8 @@ a{color:#586358}a:hover{color:#46514A}
 <p style="margin: 0; padding-top: 14px; border-top: 1px solid #E3DCCD; font-size: 17px; line-height: 1.6; color: #5F6960">Aplomb ha due parti. L’app è quella che il personale tiene in mano durante il servizio. Studio è la tua postazione: lì segui i costi, il magazzino e le vendite, aggiorni i prezzi e gestisci gli accessi. Con il Premium, Studio diventa anche un editor: piatti, ricette e vini li scrivi e li modifichi tu, e Aplomb li rilegge.</p>
 </div>
 </section>
-<a href="in-sala.html" style="flex: 1 1 440px; position: relative; overflow: hidden; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; padding: 40px 44px 30px; background: #FBF8F2; border-radius: 6px; box-shadow: 0 1px 2px rgba(47,55,49,0.06), 0 22px 44px -26px rgba(47,55,49,0.38); text-decoration: none; color: #46514A">
-<span aria-hidden="true" style="position: absolute; top: 12px; right: 30px; font-family: 'Lora', serif; font-weight: 400; font-style: italic; font-size: 84px; line-height: 1; color: #E3DCCD">1</span>
+<a href="in-sala.html" class="ap-card" style="flex: 1 1 440px; position: relative; overflow: hidden; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; padding: 40px 44px 30px; background: #FBF8F2; border-radius: 6px; box-shadow: 0 1px 2px rgba(47,55,49,0.06), 0 22px 44px -26px rgba(47,55,49,0.38); text-decoration: none; color: #46514A">
+<span class="ap-num" aria-hidden="true" style="position: absolute; top: 12px; right: 30px; font-family: 'Lora', serif; font-weight: 400; font-style: italic; font-size: 84px; line-height: 1; color: #E3DCCD">1</span>
 <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #5F6960">Il personale</span>
 <h2 style="margin: 0; max-width: 440px; font-family: 'Lora', serif; font-weight: 400; font-size: 21px; line-height: 1.4; color: #586358">Quando un collaboratore lascia il locale, ciò che sapeva non se ne va con lui: piatti, vini, ricette e regole del servizio restano scritti.</h2>
 <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5F6960">Il nuovo assunto studia la tua carta dal telefono: i tuoi piatti, i tuoi vini, il tuo modo di servire, non un manuale generico.</p>
@@ -61,8 +78,8 @@ a{color:#586358}a:hover{color:#46514A}
 <span style="font-size: 15px; font-weight: 500; color: #586358">In sala</span>
 <svg aria-hidden="true" width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="#586358" stroke-width="1.2" style="margin-left: auto"><path d="M0 6h24M19 1l5 5-5 5"></path></svg>
 </div>
-</a><a href="in-cantina-e-al-bar.html" style="flex: 1 1 440px; position: relative; overflow: hidden; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; padding: 40px 44px 30px; background: #FBF8F2; border-radius: 6px; box-shadow: 0 1px 2px rgba(47,55,49,0.06), 0 22px 44px -26px rgba(47,55,49,0.38); text-decoration: none; color: #46514A">
-<span aria-hidden="true" style="position: absolute; top: 12px; right: 30px; font-family: 'Lora', serif; font-weight: 400; font-style: italic; font-size: 84px; line-height: 1; color: #E3DCCD">2</span>
+</a><a href="in-cantina-e-al-bar.html" class="ap-card" style="flex: 1 1 440px; position: relative; overflow: hidden; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; padding: 40px 44px 30px; background: #FBF8F2; border-radius: 6px; box-shadow: 0 1px 2px rgba(47,55,49,0.06), 0 22px 44px -26px rgba(47,55,49,0.38); text-decoration: none; color: #46514A">
+<span class="ap-num" aria-hidden="true" style="position: absolute; top: 12px; right: 30px; font-family: 'Lora', serif; font-weight: 400; font-style: italic; font-size: 84px; line-height: 1; color: #E3DCCD">2</span>
 <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #5F6960">Gli ospiti</span>
 <h2 style="margin: 0; max-width: 440px; font-family: 'Lora', serif; font-weight: 400; font-size: 21px; line-height: 1.4; color: #586358">Il cameriere risponde al tavolo senza tornare in cucina: cottura, salsa e ingredienti sono nella scheda del piatto.</h2>
 <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5F6960">Gli allergeni non si affidano alla memoria: il sistema li ricava da ogni ingrediente, attraverso tutte le preparazioni, e lo chef li conferma con la propria firma.</p>
@@ -71,8 +88,8 @@ a{color:#586358}a:hover{color:#46514A}
 <span style="font-size: 15px; font-weight: 500; color: #586358">In cantina e al bar</span>
 <svg aria-hidden="true" width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="#586358" stroke-width="1.2" style="margin-left: auto"><path d="M0 6h24M19 1l5 5-5 5"></path></svg>
 </div>
-</a><a href="gestione-dei-costi.html" style="flex: 1 1 440px; position: relative; overflow: hidden; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; padding: 40px 44px 30px; background: #FBF8F2; border-radius: 6px; box-shadow: 0 1px 2px rgba(47,55,49,0.06), 0 22px 44px -26px rgba(47,55,49,0.38); text-decoration: none; color: #46514A">
-<span aria-hidden="true" style="position: absolute; top: 12px; right: 30px; font-family: 'Lora', serif; font-weight: 400; font-style: italic; font-size: 84px; line-height: 1; color: #E3DCCD">3</span>
+</a><a href="gestione-dei-costi.html" class="ap-card" style="flex: 1 1 440px; position: relative; overflow: hidden; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; padding: 40px 44px 30px; background: #FBF8F2; border-radius: 6px; box-shadow: 0 1px 2px rgba(47,55,49,0.06), 0 22px 44px -26px rgba(47,55,49,0.38); text-decoration: none; color: #46514A">
+<span class="ap-num" aria-hidden="true" style="position: absolute; top: 12px; right: 30px; font-family: 'Lora', serif; font-weight: 400; font-style: italic; font-size: 84px; line-height: 1; color: #E3DCCD">3</span>
 <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #5F6960">I costi</span>
 <h2 style="margin: 0; max-width: 440px; font-family: 'Lora', serif; font-weight: 400; font-size: 21px; line-height: 1.4; color: #586358">Conosci il costo e il margine di ogni piatto, di ogni calice e di ogni cocktail, calcolati dalla ricetta.</h2>
 <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5F6960">Prima di stampare la carta provi un prezzo e ne vedi il margine; oppure indichi il margine e ottieni il prezzo.</p>
@@ -81,8 +98,8 @@ a{color:#586358}a:hover{color:#46514A}
 <span style="font-size: 15px; font-weight: 500; color: #586358">Gestione dei costi</span>
 <svg aria-hidden="true" width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="#586358" stroke-width="1.2" style="margin-left: auto"><path d="M0 6h24M19 1l5 5-5 5"></path></svg>
 </div>
-</a><a href="come-funziona.html" style="flex: 1 1 440px; position: relative; overflow: hidden; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; padding: 40px 44px 30px; background: #FBF8F2; border-radius: 6px; box-shadow: 0 1px 2px rgba(47,55,49,0.06), 0 22px 44px -26px rgba(47,55,49,0.38); text-decoration: none; color: #46514A">
-<span aria-hidden="true" style="position: absolute; top: 12px; right: 30px; font-family: 'Lora', serif; font-weight: 400; font-style: italic; font-size: 84px; line-height: 1; color: #E3DCCD">4</span>
+</a><a href="come-funziona.html" class="ap-card" style="flex: 1 1 440px; position: relative; overflow: hidden; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px; padding: 40px 44px 30px; background: #FBF8F2; border-radius: 6px; box-shadow: 0 1px 2px rgba(47,55,49,0.06), 0 22px 44px -26px rgba(47,55,49,0.38); text-decoration: none; color: #46514A">
+<span class="ap-num" aria-hidden="true" style="position: absolute; top: 12px; right: 30px; font-family: 'Lora', serif; font-weight: 400; font-style: italic; font-size: 84px; line-height: 1; color: #E3DCCD">4</span>
 <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #5F6960">Il controllo</span>
 <h2 style="margin: 0; max-width: 440px; font-family: 'Lora', serif; font-weight: 400; font-size: 21px; line-height: 1.4; color: #586358">Stabilisci tu chi vede che cosa: la sala non vede né le grammature né i prezzi d’acquisto.</h2>
 <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5F6960">Sala e cucina consultano la stessa scheda da due lati: alla sala il racconto del piatto, alla cucina le grammature e il procedimento.</p>
@@ -92,9 +109,9 @@ a{color:#586358}a:hover{color:#46514A}
 <svg aria-hidden="true" width="26" height="12" viewBox="0 0 26 12" fill="none" stroke="#586358" stroke-width="1.2" style="margin-left: auto"><path d="M0 6h24M19 1l5 5-5 5"></path></svg>
 </div>
 </a>
-<section style="flex: 1 1 100%; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px; padding: 48px 48px 44px; background: #FBF8F2; border-radius: 6px; box-shadow: 0 1px 2px rgba(47,55,49,0.06), 0 22px 44px -26px rgba(47,55,49,0.38)">
+<section class="ap-box" style="flex: 1 1 100%; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px; padding: 48px 48px 44px; background: #FBF8F2; border-radius: 6px; box-shadow: 0 1px 2px rgba(47,55,49,0.06), 0 22px 44px -26px rgba(47,55,49,0.38)">
 <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #5F6960">Ciò che distingue Aplomb</span>
-<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 56px">
+<div class="ap-grid" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 56px">
 <div style="display: flex; flex-direction: column; gap: 10px">
 <h2 style="margin: 0; font-family: 'Lora', serif; font-weight: 400; font-size: 21px; line-height: 1.35; color: #586358">Una ricetta, tutto il resto</h2>
 <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5F6960">Ogni ricetta si scrive una volta sola e alimenta la scheda per la sala, il procedimento per la cucina, gli allergeni, i valori nutrizionali e il costo del piatto. Si corregge in un punto e si aggiorna ovunque.</p>
@@ -113,12 +130,12 @@ a{color:#586358}a:hover{color:#46514A}
 </div>
 </div>
 </section>
-<section style="flex: 1 1 100%; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 24px 56px; padding: 40px 48px; border: 1px solid #D5CDBB; border-radius: 6px">
+<section class="ap-box" style="flex: 1 1 100%; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 24px 56px; padding: 40px 48px; border: 1px solid #D5CDBB; border-radius: 6px">
 <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 14px">
 <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #5F6960">In arrivo</span>
 <h2 style="margin: 0; font-family: 'Lora', serif; font-weight: 400; font-size: 21px; line-height: 1.4; color: #586358">Funzioni in costruzione. Non indichiamo date: le annunceremo quando saranno certe.</h2>
 </div>
-<ul style="flex: 2 1 520px; margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 40px">
+<ul class="ap-grid" style="flex: 2 1 520px; margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 40px">
 <li style="font-size: 16px; line-height: 1.5; color: #5F6960">Le comunicazioni al personale in un unico canale.</li>
 <li style="font-size: 16px; line-height: 1.5; color: #5F6960">Le checklist di apertura e di chiusura, da firmare.</li>
 <li style="font-size: 16px; line-height: 1.5; color: #5F6960">La segnalazione dei guasti e delle manutenzioni.</li>
