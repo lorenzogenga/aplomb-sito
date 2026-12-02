@@ -6,7 +6,7 @@ Il sito pubblico di Aplomb, **aplombhq.com**. Questo repository è pubblico: con
 
 **Qui non si modifica niente a mano.** L'originale delle pagine è l'area di disegno su claude.ai, «Aplomb — il sito, la home». Questo repository è la copia pubblicata: si rifà dall'area di disegno a ogni aggiornamento, e una modifica fatta qui verrebbe cancellata.
 
-Per aggiornare il sito, Lorenzo lo chiede in una conversazione con Claude («aggiorna il sito»), che rilegge l'area di disegno e riscrive i file qui. GitHub Pages pubblica da solo il ramo principale.
+**Ogni modifica fatta con Claude nell'area di disegno si porta subito qui** (regola di Lorenzo, 2 dicembre 2026): Claude rilegge l'area di disegno e riscrive i file, senza aspettare che glielo si chieda. Le modifiche che Lorenzo fa a mano nell'area di disegno arrivano qui col primo aggiornamento successivo, oppure quando lui chiede «aggiorna il sito». GitHub Pages pubblica da solo il ramo principale.
 
 ## I file
 
