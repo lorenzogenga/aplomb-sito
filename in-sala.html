@@ -10,23 +10,30 @@
 <style>
 body{margin:0;background:#F2ECE1}
 a{color:#586358}a:hover{color:#46514A}
+.ap-nav-link:hover{color:#586358 !important;text-decoration-color:#586358 !important}
+@media (max-width: 640px){
+.ap-root h1,.ap-root h2,.ap-root p{max-width:100% !important;height:auto !important}
+.ap-root main > div:first-child{padding:26px 22px !important}
+.ap-root main section{padding:30px 22px !important}
+.ap-root main section > span[aria-hidden="true"]{font-size:46px !important;top:8px !important;right:14px !important}
+}
 </style>
 </head>
 <body>
-<div style="font-family: 'Jost', sans-serif; color: #46514A; background: #F2ECE1">
+<div class="ap-root" style="font-family: 'Jost', sans-serif; color: #46514A; background: #F2ECE1">
 
-<div style="background: #FBF8F2; border-bottom: 1px solid #E3DCCD">
+<div style="background: #FBF8F2; border-bottom: 1px solid #E3DCCD; position: relative; z-index: 2; box-shadow: 0 6px 16px -8px rgba(47,55,49,0.35)">
 <div style="max-width: 1160px; margin: 0 auto; padding: 8px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px">
 <a href="index.html" aria-label="Aplomb, home" style="display: inline-flex; align-items: center; gap: 12px; min-height: 44px; text-decoration: none; color: #586358">
 <img src="img/monogramma-verde.png" alt="" style="height: 36px; width: auto">
 <span style="font-family: 'Lora', serif; font-weight: 400; font-size: 23px">aplomb<sup style="font-family: 'Jost', sans-serif; font-size: 10px; margin-left: 2px">™</sup></span>
 </a>
 <nav aria-label="Pagine" style="display: flex; flex-wrap: wrap; gap: 0 32px">
-<a href="in-sala.html" aria-current="page" style="color: #586358; font-weight: 600; text-decoration: underline; text-underline-offset: 8px; text-decoration-thickness: 1px; font-size: 15px; min-height: 44px; display: inline-flex; align-items: center">IN SALA</a>
-<a href="in-cucina.html" style="color: #46514A; text-decoration: none; font-size: 15px; min-height: 44px; display: inline-flex; align-items: center">IN CUCINA</a>
-<a href="in-cantina-e-al-bar.html" style="color: #46514A; text-decoration: none; font-size: 15px; min-height: 44px; display: inline-flex; align-items: center">IN CANTINA E AL BAR</a>
-<a href="gestione-dei-costi.html" style="color: #46514A; text-decoration: none; font-size: 15px; min-height: 44px; display: inline-flex; align-items: center">GESTIONE DEI COSTI</a>
-<a href="come-funziona.html" style="color: #46514A; text-decoration: none; font-size: 15px; min-height: 44px; display: inline-flex; align-items: center">COME FUNZIONA</a>
+<a href="in-sala.html" aria-current="page" style="color: #586358; font-weight: 600; letter-spacing: 0.06em; text-decoration: underline; text-underline-offset: 7px; text-decoration-thickness: 2px; font-size: 15px; min-height: 44px; display: inline-flex; align-items: center">IN SALA</a>
+<a href="in-cucina.html" class="ap-nav-link" style="color: #46514A; text-decoration: underline; text-decoration-color: rgba(70,81,74,0.3); text-decoration-thickness: 1px; text-underline-offset: 7px; font-weight: 500; letter-spacing: 0.06em; font-size: 15px; min-height: 44px; display: inline-flex; align-items: center">IN CUCINA</a>
+<a href="in-cantina-e-al-bar.html" class="ap-nav-link" style="color: #46514A; text-decoration: underline; text-decoration-color: rgba(70,81,74,0.3); text-decoration-thickness: 1px; text-underline-offset: 7px; font-weight: 500; letter-spacing: 0.06em; font-size: 15px; min-height: 44px; display: inline-flex; align-items: center">IN CANTINA E AL BAR</a>
+<a href="gestione-dei-costi.html" class="ap-nav-link" style="color: #46514A; text-decoration: underline; text-decoration-color: rgba(70,81,74,0.3); text-decoration-thickness: 1px; text-underline-offset: 7px; font-weight: 500; letter-spacing: 0.06em; font-size: 15px; min-height: 44px; display: inline-flex; align-items: center">GESTIONE DEI COSTI</a>
+<a href="come-funziona.html" class="ap-nav-link" style="color: #46514A; text-decoration: underline; text-decoration-color: rgba(70,81,74,0.3); text-decoration-thickness: 1px; text-underline-offset: 7px; font-weight: 500; letter-spacing: 0.06em; font-size: 15px; min-height: 44px; display: inline-flex; align-items: center">COME FUNZIONA</a>
 </nav>
 </div>
 </div>
